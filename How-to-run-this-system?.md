@@ -73,20 +73,20 @@ IP是固定格式，后面的域名随便取名，看着像个域名即可。
 
 
 
-# 部署到阿里云虚拟主机(2018.11.7)
+# 部署到腾讯云(2024.9.27)
 
-1.先把blog二级域名解析到空间，再绑定到阿里云空间  
+1.先把blog二级域名解析到空间，再绑定到云空间  
 2.子域名指向子目录：在根目录htdocs下创建文件.htaccess，内容如下。  
 
 ```
 RewriteEngine On
 RewriteBase /
-# 绑定 blog.applymed.cn 到子目录 txtBlog
-RewriteCond %{HTTP_HOST} ^blog.applymed.cn$ [NC]
+# 绑定 blog.biomooc.com 到子目录 txtBlog
+RewriteCond %{HTTP_HOST} ^blog.biomooc.com$ [NC]
 RewriteCond %{REQUEST_URI} !^/txtBlog/
 RewriteRule ^(.*)$ /txtBlog/$1 [L,QSA]
 #可以绑定多个，只需要重复以上三行代码，并更改一下域名、目录名 就好了
 ```
 
 3.折腾了半天无法显示，最后发现是缓存实现不了。先注释掉index.php中的两行缓存后，一切正常显示了。  
-4.网址： http://blog.applymed.cn/ [域名已过期]
+4.网址： http://blog.biomooc.com/
