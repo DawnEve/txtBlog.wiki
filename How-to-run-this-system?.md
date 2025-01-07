@@ -4,6 +4,7 @@
 下文是 win 上的部署，其他环境请自行摸索。
 
 
+
 ## 1.下载并安装xampp
 使用bing搜索 xampp，下载 php 5.6 最新子版本，比如：
 ```
@@ -11,6 +12,8 @@ https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/5.6.33/
 强烈建议安装到某磁盘根目录，比如 G:/xampp/
 否则目录层次过多，以后使用极其不便！
 ```
+
+- 我的win在用的是 php 5.6.40，MAC 用户也可以试试Mac下的该版本: https://sourceforge.net/projects/xampp/files/
 
 
 ## 2.在本机 host 文件设置虚拟域名
