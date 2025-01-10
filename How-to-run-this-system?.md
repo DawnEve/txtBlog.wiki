@@ -14,6 +14,7 @@ https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/5.6.33/
 ```
 
 - 我的win在用的是 php 5.6.40，MAC 用户也可以试试Mac下的该版本: https://sourceforge.net/projects/xampp/files/
+- Mac: refer [issue#16](https://github.com/DawnEve/txtBlog/issues/16)
 
 
 ## 2.在本机 host 文件设置虚拟域名
